@@ -1,8 +1,3 @@
----
-
-### 2. Rewritten `Usage_guide.md`
-
-```markdown
 # OBD Workbench — Usage Guide
 
 > **Safety & Vibe-Coded Notice:** OBD Workbench is AI-assisted (vibe-coded) software provided **as-is with no warranty**. It is built for read-only telemetry, 2D heatmaps, and standard diagnostics (plus confirmation-gated trouble-code resets). It cannot flash or tune ECUs. **Never operate this app while driving.**

@@ -1,0 +1,14 @@
+dist/
+build/
+*.spec
+*.bak
+*.log
+*_discovery.txt
+obd_log_*.csv
+settings.json
+layouts.json
+brands.json
+custom_math.json
+pid_packs/
+dtc_libraries/
+__pycache__/

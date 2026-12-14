@@ -1,4 +1,3 @@
-# OBD-Workshop
 # OBD Workbench
 
 A lightweight, cross-platform (Windows & Linux) OBD-II live graphing, 2D heatmap, and diagnostics desktop app built with Python, PySide6, PyQtGraph, and PySerial.
